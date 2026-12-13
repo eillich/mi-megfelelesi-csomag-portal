@@ -1,0 +1,6 @@
+{
+  "name": "MI-megfelelési csomag portál (demó)",
+  "description": "Ügyvédi irodai MI-rendelet megfelelési csomagkezelő és ügyfél-előnézeti portál.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

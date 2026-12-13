@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+
+<html lang="hu"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_dashboard" name="shell-type"/><title>MI-megfelelési csomag (demó)</title><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{"colors":{"on-primary-fixed":"#061d2f","on-tertiary":"#ffffff","inverse-on-surface":"#eff1f3","primary-fixed":"#cfe5fd","primary-container":"#0f2537","surface-variant":"#e0e3e5","secondary-container":"#4b69ea","on-secondary":"#ffffff","on-primary-container":"#788da3","on-tertiary-container":"#a68560","secondary-fixed-dim":"#b8c3ff","tertiary-container":"#341f04","on-surface-variant":"#43474c","error":"#ba1a1a","surface-container-low":"#f2f4f6","on-primary":"#ffffff","error-container":"#ffdad6","inverse-surface":"#2d3133","secondary":"#2d4fcf","tertiary":"#180b00","outline":"#74777d","surface-tint":"#4c6075","surface-bright":"#f7f9fb","on-secondary-fixed-variant":"#0736ba","on-background":"#191c1e","on-error":"#ffffff","on-error-container":"#93000a","surface-dim":"#d8dadc","inverse-primary":"#b3c9e0","on-secondary-fixed":"#001355","primary":"#000f1d","tertiary-fixed-dim":"#e6c098","surface":"#f7f9fb","secondary-fixed":"#dde1ff","on-primary-fixed-variant":"#34495c","surface-container-lowest":"#ffffff","primary-fixed-dim":"#b3c9e0","on-tertiary-fixed":"#2b1700","tertiary-fixed":"#ffddb9","surface-container-highest":"#e0e3e5","outline-variant":"#c3c7cd","surface-container-high":"#e6e8ea","surface-container":"#eceef0","on-secondary-container":"#fffbff","on-tertiary-fixed-variant":"#5c4223","background":"#f7f9fb","on-surface":"#191c1e"},"borderRadius":{"DEFAULT":"0.125rem","lg":"0.25rem","xl":"0.5rem","full":"0.75rem"},"spacing":{"space-xl":"2rem","space-xs":"0.25rem","margin":"2rem","space-md":"1rem","gutter":"1.5rem","space-sm":"0.5rem","space-lg":"1.5rem"},"fontFamily":{"title-lg":["Inter"],"title-md":["Inter"],"body-md":["Inter"],"headline-lg-mobile":["Inter"],"body-sm":["Inter"],"body-lg":["Inter"],"headline-lg":["Inter"],"headline-sm":["Inter"],"label-md":["Inter"],"label-lg":["Inter"],"headline-md":["Inter"],"label-sm":["Inter"]},"fontSize":{"title-lg":["18px",{"lineHeight":"26px","fontWeight":"600"}],"title-md":["16px",{"lineHeight":"24px","fontWeight":"600"}],"body-md":["14px",{"lineHeight":"20px","fontWeight":"400"}],"headline-lg-mobile":["24px",{"lineHeight":"32px","letterSpacing":"-0.015em","fontWeight":"600"}],"body-sm":["13px",{"lineHeight":"18px","fontWeight":"400"}],"body-lg":["16px",{"lineHeight":"24px","fontWeight":"400"}],"headline-lg":["32px",{"lineHeight":"40px","letterSpacing":"-0.02em","fontWeight":"600"}],"headline-sm":["20px",{"lineHeight":"28px","letterSpacing":"-0.01em","fontWeight":"600"}],"label-md":["12px",{"lineHeight":"16px","letterSpacing":"0.01em","fontWeight":"500"}],"label-lg":["14px",{"lineHeight":"20px","fontWeight":"500"}],"headline-md":["24px",{"lineHeight":"32px","letterSpacing":"-0.015em","fontWeight":"600"}],"label-sm":["11px",{"lineHeight":"16px","letterSpacing":"0.02em","fontWeight":"600"}]}}}};</script></head><body class="bg-surface font-body-md text-body-md text-on-surface"><aside class="fixed left-0 top-0 h-full w-64 bg-primary-container text-on-primary z-50 flex flex-col pt-space-lg pb-space-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="px-space-lg mb-space-xl"><div class="font-title-md text-title-md text-on-primary tracking-tight">…………… Ügyvédi Iroda</div><div class="font-label-md text-label-md text-on-primary-container mt-space-xs">MI-megfelelési csomag (demó)</div></div><nav class="flex-1 px-space-md flex flex-col gap-space-xs" data-active-classes="bg-secondary-container text-on-secondary-container font-semibold rounded-lg"><a aria-current="page" class="flex items-center px-space-md py-space-sm transition-colors bg-secondary-container text-on-secondary-container font-semibold rounded-lg" data-path="ügyek" href="#"><span class="material-symbols-outlined mr-space-sm text-[20px]">folder_open</span>Ügyek</a><a class="flex items-center px-space-md py-space-sm rounded-lg font-label-lg text-label-lg text-on-primary-container hover:bg-primary hover:text-on-primary transition-colors" data-path="új-ügy" href="#"><span class="material-symbols-outlined mr-space-sm text-[20px]">add_circle</span>Új ügy</a><div class="mt-space-lg mb-space-xs px-space-md font-label-sm text-label-sm uppercase tracking-wider text-on-primary-container">Előnézet</div><a class="flex items-center px-space-md py-space-sm rounded-lg font-label-lg text-label-lg text-on-primary-container hover:bg-primary hover:text-on-primary transition-colors" data-path="előnézet-ügyfél" href="#"><span class="material-symbols-outlined mr-space-sm text-[20px]">business_center</span>Ügyfél</a><a class="flex items-center px-space-md py-space-sm rounded-lg font-label-lg text-label-lg text-on-primary-container hover:bg-primary hover:text-on-primary transition-colors" data-path="előnézet-munkavállaló" href="#"><span class="material-symbols-outlined mr-space-sm text-[20px]">badge</span>Munkavállaló</a></nav></aside><div class="pl-64"><header class="fixed top-0 left-64 right-0 h-16 bg-surface/80 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)] z-40 flex items-center justify-end px-margin gap-space-md"><span class="font-label-lg text-label-lg text-on-surface">Ügyvéd (demó)</span><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></header><main class="relative pt-16 bg-surface min-h-screen w-full px-margin py-space-lg"><div class="flex flex-col w-full gap-space-lg">
+<!-- Fejléc sáv -->
+<div class="flex flex-wrap items-center justify-between gap-space-md bg-surface-container-lowest rounded-xl p-space-lg shadow-sm">
+<div class="flex items-center gap-space-md min-w-0">
+<div class="w-10 h-10 rounded-lg bg-primary-container flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-on-primary text-[22px]">gavel</span>
+</div>
+<div class="min-w-0">
+<div class="flex items-center gap-space-sm">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant">Ügyek</span>
+<span class="text-outline-variant">/</span>
+<span class="font-label-sm text-label-sm text-secondary font-semibold">Minősítés</span>
+</div>
+<h1 class="font-headline-sm text-headline-sm text-on-surface truncate">Alfa Pékség Kft. – MI-2026/014 – Minősítés</h1>
+</div>
+</div>
+<div class="flex items-center gap-space-sm">
+<span class="inline-flex items-center gap-space-xs px-space-sm py-space-xs rounded-lg bg-surface-container text-on-surface-variant font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[16px]">schedule</span>
+        Folyamatban
+      </span>
+</div>
+</div>
+<!-- Kétoszlopos elrendezés -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter items-start">
+<!-- Bal oszlop (7 oszlop) -->
+<div class="lg:col-span-7 flex flex-col gap-space-lg">
+<!-- Szövegmező kártya -->
+<div class="bg-surface-container-lowest rounded-xl p-space-lg shadow-sm flex flex-col gap-space-md">
+<div class="flex items-center justify-between gap-space-sm">
+<label class="font-title-md text-title-md text-on-surface" for="ai-description">
+            Az ügyfél MI-használatának leírása
+          </label>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Belső jogi feljegyzés</span>
+</div>
+<textarea class="w-full rounded-lg bg-surface-container-low p-space-md font-body-md text-body-md text-on-surface placeholder:text-outline focus:outline-none focus:bg-surface-container transition-colors resize-y" id="ai-description" rows="5">A marketinges MI-vel készít reklámvideót, amelyben a pékség valódi üzlete és egy ismert helyi tér látszik.</textarea>
+<div class="flex items-center justify-between gap-space-md pt-space-xs">
+<span class="font-body-sm text-body-sm text-on-surface-variant">
+            Minél részletesebb a leírás, annál pontosabb a szöveghasonlósági javaslat.
+          </span>
+<button class="inline-flex items-center gap-space-sm px-space-md py-space-sm rounded-lg bg-secondary text-on-secondary font-label-lg text-label-lg hover:bg-secondary/90 transition-colors shadow-sm shrink-0 cursor-pointer" id="btn-request-ai" type="button">
+<span class="material-symbols-outlined text-[18px]">auto_awesome</span>
+<span>MI-javaslat kérése</span>
+</button>
+</div>
+</div>
+<!-- Javaslat szöveghasonlóság alapján kártya -->
+<div class="bg-surface-container-lowest rounded-xl p-space-lg shadow-sm flex flex-col gap-space-md transition-opacity duration-300" id="suggestions-card">
+<div class="flex items-center justify-between gap-space-sm">
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-secondary text-[20px]">analytics</span>
+<h2 class="font-title-md text-title-md text-on-surface">Javaslat szöveghasonlóság alapján</h2>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Legfeljebb 3 releváns helyzet</span>
+</div>
+<div class="flex flex-col gap-space-sm">
+<!-- Javaslat 1 -->
+<div class="flex items-center justify-between gap-space-md p-space-md rounded-lg bg-surface-container-low hover:bg-surface-container transition-colors">
+<div class="flex items-center gap-space-md min-w-0">
+<div class="w-12 h-8 rounded-lg bg-secondary-fixed text-on-secondary-fixed flex items-center justify-center font-label-md text-label-md font-semibold shrink-0">
+                0,82
+              </div>
+<div class="min-w-0">
+<p class="font-body-md text-body-md text-on-surface font-medium truncate">
+                  C1 – Deepfake kép, videó vagy hang · 0,82
+                </p>
+</div>
+</div>
+<button class="inline-flex items-center gap-space-xs px-space-md py-space-xs rounded-lg bg-surface-container-lowest text-secondary font-label-md text-label-md hover:bg-secondary-fixed transition-colors shadow-sm shrink-0 cursor-pointer" data-accept-btn="" data-target="c1" type="button">
+<span class="material-symbols-outlined text-[16px]">check</span>
+<span>Elfogadom</span>
+</button>
+</div>
+<!-- Javaslat 2 -->
+<div class="flex items-center justify-between gap-space-md p-space-md rounded-lg bg-surface-container-low hover:bg-surface-container transition-colors">
+<div class="flex items-center gap-space-md min-w-0">
+<div class="w-12 h-8 rounded-lg bg-secondary-fixed text-on-secondary-fixed flex items-center justify-center font-label-md text-label-md font-semibold shrink-0">
+                0,41
+              </div>
+<div class="min-w-0">
+<p class="font-body-md text-body-md text-on-surface font-medium truncate">
+                  C4 – Közérdekű ügyről tájékoztató szöveg · 0,41
+                </p>
+</div>
+</div>
+<button class="inline-flex items-center gap-space-xs px-space-md py-space-xs rounded-lg bg-surface-container-lowest text-secondary font-label-md text-label-md hover:bg-secondary-fixed transition-colors shadow-sm shrink-0 cursor-pointer" data-accept-btn="" data-target="c4" type="button">
+<span class="material-symbols-outlined text-[16px]">check</span>
+<span>Elfogadom</span>
+</button>
+</div>
+</div>
+<!-- Tájékoztató sor -->
+<div class="flex items-center gap-space-sm p-space-sm rounded-lg bg-surface-container text-on-surface-variant">
+<span class="material-symbols-outlined text-[18px] shrink-0">info</span>
+<p class="font-body-sm text-body-sm">
+            A javaslat csak segítség, a jelölőnégyzeteket nem tölti ki. A döntés az ügyvédé.
+          </p>
+</div>
+</div>
+</div>
+<!-- Jobb oszlop (5 oszlop) -->
+<div class="lg:col-span-5 flex flex-col gap-space-lg">
+<!-- 1) Mindig a csomag része blokk -->
+<div class="bg-surface-container-lowest rounded-xl p-space-lg shadow-sm flex flex-col gap-space-md">
+<div class="flex items-center justify-between gap-space-sm">
+<h2 class="font-title-md text-title-md text-on-surface">Mindig a csomag része</h2>
+<span class="inline-flex items-center gap-space-xs font-label-sm text-label-sm text-on-surface-variant">
+<span class="material-symbols-outlined text-[16px]">lock</span>
+            Kötelező elemek
+          </span>
+</div>
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-center gap-space-sm p-space-sm rounded-lg bg-surface-container-low text-on-surface">
+<span class="material-symbols-outlined text-secondary text-[20px]" style="font-variation-settings: 'FILL' 1;">check_box</span>
+<span class="font-body-md text-body-md font-medium flex-1">A – Vezetői tájékoztató</span>
+<span class="material-symbols-outlined text-outline text-[16px]">lock</span>
+</div>
+<div class="flex flex-col gap-space-sm p-space-sm rounded-lg bg-surface-container-low text-on-surface">
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-secondary text-[20px]" style="font-variation-settings: 'FILL' 1;">check_box</span>
+<span class="font-body-md text-body-md font-medium flex-1">B – MI-jártasság: belső szabályzat (hamarosan) és alapoktatás</span>
+<span class="material-symbols-outlined text-outline text-[16px]">lock</span>
+</div>
+<!-- Toggle kapcsoló B alatt -->
+<div class="flex items-center justify-between gap-space-md pt-space-xs pl-space-lg">
+<label class="font-body-sm text-body-sm text-on-surface-variant cursor-pointer" for="toggle-training">
+                Az ügyfélnél már volt oktatás – az ügyfél dönt, kéri-e az oktatási anyagot
+              </label>
+<button aria-checked="false" class="relative inline-flex h-6 w-11 shrink-0 cursor-pointer rounded-full bg-surface-container-highest transition-colors duration-200 focus:outline-none" id="toggle-training" role="switch" type="button">
+<span class="pointer-events-none inline-block h-5 w-5 translate-x-0.5 translate-y-0.5 rounded-full bg-surface-container-lowest shadow-sm transition-transform duration-200" id="toggle-training-knob"></span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<!-- 2) Jelölés blokk -->
+<div class="bg-surface-container-lowest rounded-xl p-space-lg shadow-sm flex flex-col gap-space-md">
+<h2 class="font-title-md text-title-md text-on-surface">
+          Jelölés (ha a cég a nyilvánosság felé közvetít)
+        </h2>
+<div class="flex flex-col gap-space-sm">
+<label class="flex items-start gap-space-sm p-space-sm rounded-lg bg-surface-container-low hover:bg-surface-container transition-colors cursor-pointer">
+<input checked="" class="mt-0.5 h-4 w-4 rounded border-outline-variant text-secondary focus:ring-secondary cursor-pointer" id="check-c1" type="checkbox"/>
+<span class="font-body-md text-body-md text-on-surface">C1 – Deepfake kép, videó vagy hang</span>
+</label>
+<label class="flex items-start gap-space-sm p-space-sm rounded-lg bg-surface-container-low hover:bg-surface-container transition-colors cursor-pointer">
+<input class="mt-0.5 h-4 w-4 rounded border-outline-variant text-secondary focus:ring-secondary cursor-pointer" id="check-c2" type="checkbox"/>
+<span class="font-body-md text-body-md text-on-surface">C2 – Művészeti, kreatív, szatirikus vagy fiktív mű</span>
+</label>
+<label class="flex items-start gap-space-sm p-space-sm rounded-lg bg-surface-container-low hover:bg-surface-container transition-colors cursor-pointer">
+<input class="mt-0.5 h-4 w-4 rounded border-outline-variant text-secondary focus:ring-secondary cursor-pointer" id="check-c3" type="checkbox"/>
+<span class="font-body-md text-body-md text-on-surface">C3 – Csevegőprogram (ha a cég szolgáltató)</span>
+</label>
+<label class="flex items-start gap-space-sm p-space-sm rounded-lg bg-surface-container-low hover:bg-surface-container transition-colors cursor-pointer">
+<input class="mt-0.5 h-4 w-4 rounded border-outline-variant text-secondary focus:ring-secondary cursor-pointer" id="check-c4" type="checkbox"/>
+<span class="font-body-md text-body-md text-on-surface">C4 – Közérdekű ügyről tájékoztató szöveg</span>
+</label>
+</div>
+</div>
+<!-- 3) Külön jelölőnégyzet D + halvány figyelmeztető sáv -->
+<div class="bg-surface-container-lowest rounded-xl p-space-lg shadow-sm flex flex-col gap-space-sm">
+<label class="flex items-start gap-space-sm p-space-sm rounded-lg bg-surface-container-low hover:bg-surface-container transition-colors cursor-pointer">
+<input class="mt-0.5 h-4 w-4 rounded border-outline-variant text-secondary focus:ring-secondary cursor-pointer" id="checkbox-d" type="checkbox"/>
+<span class="font-body-md text-body-md text-on-surface font-medium">
+            D – Nagy kockázatú, tiltott, szolgáltatói vagy egyedi eset
+          </span>
+</label>
+<div class="flex items-center gap-space-sm p-space-sm rounded-lg bg-surface-container text-on-surface-variant" id="warning-d">
+<span class="material-symbols-outlined text-[18px] shrink-0 text-outline">info</span>
+<span class="font-body-sm text-body-sm">
+            Ha bejelöli: egyedi tanácsadás szükséges – ehhez nincs automatikus anyag.
+          </span>
+</div>
+</div>
+<!-- 4) Felülvizsgálat dátuma és Csomag előnézete -->
+<div class="bg-surface-container-lowest rounded-xl p-space-lg shadow-sm flex flex-col gap-space-md">
+<div class="flex flex-col gap-space-xs">
+<label class="font-label-lg text-label-lg text-on-surface" for="review-date">
+            Felülvizsgálat dátuma
+          </label>
+<input class="w-full rounded-lg bg-surface-container-low px-space-md py-space-sm font-body-md text-body-md text-on-surface focus:outline-none focus:bg-surface-container transition-colors border border-transparent focus:border-outline-variant" id="review-date" type="text" value="2027.11.20."/>
+</div>
+<button class="w-full inline-flex items-center justify-center gap-space-sm px-space-lg py-space-md rounded-lg bg-primary-container text-on-primary font-label-lg text-label-lg hover:bg-primary transition-colors shadow-sm cursor-pointer" type="button">
+<span>Csomag előnézete</span>
+<span class="material-symbols-outlined text-[20px]">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<script>
+  (function () {
+    const toggleBtn = document.getElementById('toggle-training');
+    const toggleKnob = document.getElementById('toggle-training-knob');
+    if (toggleBtn && toggleKnob) {
+      toggleBtn.addEventListener('click', function () {
+        const isChecked = toggleBtn.getAttribute('aria-checked') === 'true';
+        toggleBtn.setAttribute('aria-checked', String(!isChecked));
+        if (!isChecked) {
+          toggleBtn.classList.remove('bg-surface-container-highest');
+          toggleBtn.classList.add('bg-secondary');
+          toggleKnob.classList.remove('translate-x-0.5');
+          toggleKnob.classList.add('translate-x-5');
+        } else {
+          toggleBtn.classList.add('bg-surface-container-highest');
+          toggleBtn.classList.remove('bg-secondary');
+          toggleKnob.classList.remove('translate-x-0.5');
+          toggleKnob.classList.add('translate-x-0.5');
+        }
+      });
+    }
+
+    const acceptButtons = document.querySelectorAll('[data-accept-btn]');
+    acceptButtons.forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        const isAccepted = btn.dataset.accepted === 'true';
+        if (!isAccepted) {
+          btn.dataset.accepted = 'true';
+          btn.classList.remove('bg-surface-container-lowest', 'text-secondary');
+          btn.classList.add('bg-secondary', 'text-on-secondary');
+          btn.innerHTML = '<span class="material-symbols-outlined text-[16px]">done_all</span><span>Elfogadva</span>';
+        } else {
+          btn.dataset.accepted = 'false';
+          btn.classList.add('bg-surface-container-lowest', 'text-secondary');
+          btn.classList.remove('bg-secondary', 'text-on-secondary');
+          btn.innerHTML = '<span class="material-symbols-outlined text-[16px]">check</span><span>Elfogadom</span>';
+        }
+      });
+    });
+
+    const requestBtn = document.getElementById('btn-request-ai');
+    const suggestionsCard = document.getElementById('suggestions-card');
+    if (requestBtn && suggestionsCard) {
+      requestBtn.addEventListener('click', function () {
+        suggestionsCard.classList.add('opacity-50');
+        setTimeout(function () {
+          suggestionsCard.classList.remove('opacity-50');
+        }, 350);
+      });
+    }
+  })();
+</script></main></div></body></html>

@@ -1,0 +1,333 @@
+<!DOCTYPE html><html lang="hu"><head><meta charset="utf-8"><meta content="width=device-width, initial-scale=1.0" name="viewport"><meta content="web_dashboard" name="shell-type"><title>MI-megfelelési csomag (demó)</title><link href="https://fonts.googleapis.com" rel="preconnect"><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{"colors":{"on-primary-fixed":"#061d2f","on-tertiary":"#ffffff","inverse-on-surface":"#eff1f3","primary-fixed":"#cfe5fd","primary-container":"#0f2537","surface-variant":"#e0e3e5","secondary-container":"#4b69ea","on-secondary":"#ffffff","on-primary-container":"#788da3","on-tertiary-container":"#a68560","secondary-fixed-dim":"#b8c3ff","tertiary-container":"#341f04","on-surface-variant":"#43474c","error":"#ba1a1a","surface-container-low":"#f2f4f6","on-primary":"#ffffff","error-container":"#ffdad6","inverse-surface":"#2d3133","secondary":"#2d4fcf","tertiary":"#180b00","outline":"#74777d","surface-tint":"#4c6075","surface-bright":"#f7f9fb","on-secondary-fixed-variant":"#0736ba","on-background":"#191c1e","on-error":"#ffffff","on-error-container":"#93000a","surface-dim":"#d8dadc","inverse-primary":"#b3c9e0","on-secondary-fixed":"#001355","primary":"#000f1d","tertiary-fixed-dim":"#e6c098","surface":"#f7f9fb","secondary-fixed":"#dde1ff","on-primary-fixed-variant":"#34495c","surface-container-lowest":"#ffffff","primary-fixed-dim":"#b3c9e0","on-tertiary-fixed":"#2b1700","tertiary-fixed":"#ffddb9","surface-container-highest":"#e0e3e5","outline-variant":"#c3c7cd","surface-container-high":"#e6e8ea","surface-container":"#eceef0","on-secondary-container":"#fffbff","on-tertiary-fixed-variant":"#5c4223","background":"#f7f9fb","on-surface":"#191c1e"},"borderRadius":{"DEFAULT":"0.125rem","lg":"0.25rem","xl":"0.5rem","full":"0.75rem"},"spacing":{"space-xl":"2rem","space-xs":"0.25rem","margin":"2rem","space-md":"1rem","gutter":"1.5rem","space-sm":"0.5rem","space-lg":"1.5rem"},"fontFamily":{"title-lg":["Inter"],"title-md":["Inter"],"body-md":["Inter"],"headline-lg-mobile":["Inter"],"body-sm":["Inter"],"body-lg":["Inter"],"headline-lg":["Inter"],"headline-sm":["Inter"],"label-md":["Inter"],"label-lg":["Inter"],"headline-md":["Inter"],"label-sm":["Inter"]},"fontSize":{"title-lg":["18px",{"lineHeight":"26px","fontWeight":"600"}],"title-md":["16px",{"lineHeight":"24px","fontWeight":"600"}],"body-md":["14px",{"lineHeight":"20px","fontWeight":"400"}],"headline-lg-mobile":["24px",{"lineHeight":"32px","letterSpacing":"-0.015em","fontWeight":"600"}],"body-sm":["13px",{"lineHeight":"18px","fontWeight":"400"}],"body-lg":["16px",{"lineHeight":"24px","fontWeight":"400"}],"headline-lg":["32px",{"lineHeight":"40px","letterSpacing":"-0.02em","fontWeight":"600"}],"headline-sm":["20px",{"lineHeight":"28px","letterSpacing":"-0.01em","fontWeight":"600"}],"label-md":["12px",{"lineHeight":"16px","letterSpacing":"0.01em","fontWeight":"500"}],"label-lg":["14px",{"lineHeight":"20px","fontWeight":"500"}],"headline-md":["24px",{"lineHeight":"32px","letterSpacing":"-0.015em","fontWeight":"600"}],"label-sm":["11px",{"lineHeight":"16px","letterSpacing":"0.02em","fontWeight":"600"}]}}}};</script></head><body class="bg-surface font-body-md text-body-md text-on-surface"><aside class="fixed left-0 top-0 h-full w-64 bg-primary-container text-on-primary z-50 flex flex-col pt-space-lg pb-space-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="px-space-lg mb-space-xl"><div class="font-title-md text-title-md text-on-primary tracking-tight">…………… Ügyvédi Iroda</div><div class="font-label-md text-label-md text-on-primary-container mt-space-xs">MI-megfelelési csomag (demó)</div></div><nav class="flex-1 px-space-md flex flex-col gap-space-xs" data-active-classes="bg-secondary-container text-on-secondary-container font-semibold rounded-lg"><a aria-current="page" class="flex items-center px-space-md py-space-sm transition-colors bg-secondary-container text-on-secondary-container font-semibold rounded-lg" data-path="ügyek" href="#"><span class="material-symbols-outlined mr-space-sm text-[20px]">folder_open</span>Ügyek</a><a class="flex items-center px-space-md py-space-sm rounded-lg font-label-lg text-label-lg text-on-primary-container hover:bg-primary hover:text-on-primary transition-colors" data-path="új-ügy" href="#"><span class="material-symbols-outlined mr-space-sm text-[20px]">add_circle</span>Új ügy</a><div class="mt-space-lg mb-space-xs px-space-md font-label-sm text-label-sm uppercase tracking-wider text-on-primary-container">Előnézet</div><a class="flex items-center px-space-md py-space-sm rounded-lg font-label-lg text-label-lg text-on-primary-container hover:bg-primary hover:text-on-primary transition-colors" data-path="előnézet-ügyfél" href="#"><span class="material-symbols-outlined mr-space-sm text-[20px]">business_center</span>Ügyfél</a><a class="flex items-center px-space-md py-space-sm rounded-lg font-label-lg text-label-lg text-on-primary-container hover:bg-primary hover:text-on-primary transition-colors" data-path="előnézet-munkavállaló" href="#"><span class="material-symbols-outlined mr-space-sm text-[20px]">badge</span>Munkavállaló</a></nav></aside><div class="pl-64"><header class="fixed top-0 left-64 right-0 h-16 bg-surface/80 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)] z-40 flex items-center justify-end px-margin gap-space-md"><span class="font-label-lg text-label-lg text-on-surface">Ügyvéd (demó)</span><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></header><main class="relative pt-16 bg-surface min-h-screen w-full px-margin py-space-lg"><div class="flex flex-col w-full gap-space-lg">
+<!-- Top Action & Page Header -->
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-space-md">
+<div>
+<div class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant mb-space-xs">
+        MI-rendelet megfelelőség • Aktív portfólió
+      </div>
+<h1 class="font-headline-lg text-headline-lg text-on-surface">
+        Ügyek áttekintése
+      </h1>
+</div>
+<div class="flex items-center gap-space-sm">
+<button class="inline-flex items-center gap-space-sm bg-primary hover:bg-primary-container text-on-primary font-label-lg text-label-lg px-space-md py-space-sm rounded-lg shadow-sm transition-colors cursor-pointer" onclick="window.location.hash='#új-ügy'" type="button">
+<span class="material-symbols-outlined text-[20px]">add_circle</span>
+<span>Új ügy</span>
+</button>
+</div>
+</div>
+<!-- Summary Bento Row -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter">
+<!-- KPI Card 1 -->
+<div class="md:col-span-3 bg-surface-container-lowest rounded-xl p-space-lg shadow-sm flex flex-col justify-between">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md text-on-surface-variant">Összes aktív ügy</span>
+<span class="w-8 h-8 rounded-lg bg-primary-fixed text-on-primary-fixed flex items-center justify-center">
+<span class="material-symbols-outlined text-[18px]">folder_open</span>
+</span>
+</div>
+<div class="mt-space-md flex items-baseline gap-space-sm">
+<span class="font-headline-md text-headline-md text-on-surface">4</span>
+<span class="font-label-sm text-label-sm text-secondary">+1 ezen a héten</span>
+</div>
+</div>
+<!-- KPI Card 2 -->
+<div class="md:col-span-3 bg-surface-container-lowest rounded-xl p-space-lg shadow-sm flex flex-col justify-between">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md text-on-surface-variant">Egyedi tanácsadás</span>
+<span class="w-8 h-8 rounded-lg bg-error-container text-on-error-container flex items-center justify-center">
+<span class="material-symbols-outlined text-[18px]">warning</span>
+</span>
+</div>
+<div class="mt-space-md flex items-baseline gap-space-sm">
+<span class="font-headline-md text-headline-md text-on-surface">1</span>
+<span class="font-label-sm text-label-sm text-on-error-container">Azonnali figyelmet igényel</span>
+</div>
+</div>
+<!-- KPI Card 3: Training Completion Visual -->
+<div class="md:col-span-6 bg-surface-container-lowest rounded-xl p-space-lg shadow-sm flex items-center justify-between gap-space-lg">
+<div class="flex flex-col justify-between min-w-0">
+<span class="font-label-md text-label-md text-on-surface-variant">Munkavállalói oktatás összesítve</span>
+<div class="mt-space-sm flex items-baseline gap-space-sm">
+<span class="font-headline-md text-headline-md text-on-surface">85 / 148</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">visszaigazolva (57%)</span>
+</div>
+<div class="mt-space-sm w-48 h-2 bg-surface-container rounded-full overflow-hidden">
+<div class="h-full bg-secondary rounded-full transition-all duration-500" style="width: 57%"></div>
+</div>
+</div>
+<div class="shrink-0 flex items-center gap-space-md">
+<svg aria-hidden="true" class="w-16 h-16 -rotate-90 text-secondary" viewBox="0 0 36 36">
+<circle cx="18" cy="18" fill="none" r="15.9155" stroke="currentColor" stroke-opacity="0.15" stroke-width="3.5"></circle>
+<circle cx="18" cy="18" fill="none" r="15.9155" stroke="currentColor" stroke-dasharray="57, 100" stroke-linecap="round" stroke-width="3.5"></circle>
+</svg>
+</div>
+</div>
+</div>
+<!-- Filter & Search Bar -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm flex flex-col lg:flex-row lg:items-center justify-between gap-space-md">
+<div class="flex flex-wrap items-center gap-space-xs" id="status-filters">
+<button class="filter-btn bg-primary text-on-primary font-label-md text-label-md px-space-md py-space-xs rounded-lg transition-colors cursor-pointer" data-filter="all" type="button">
+        Összes (4)
+      </button>
+<button class="filter-btn bg-surface-container-low hover:bg-surface-container text-on-surface-variant font-label-md text-label-md px-space-md py-space-xs rounded-lg transition-colors cursor-pointer" data-filter="Minősítésre vár" type="button">
+        Minősítésre vár
+      </button>
+<button class="filter-btn bg-surface-container-low hover:bg-surface-container text-on-surface-variant font-label-md text-label-md px-space-md py-space-xs rounded-lg transition-colors cursor-pointer" data-filter="Jóváhagyásra vár" type="button">
+        Jóváhagyásra vár
+      </button>
+<button class="filter-btn bg-surface-container-low hover:bg-surface-container text-on-surface-variant font-label-md text-label-md px-space-md py-space-xs rounded-lg transition-colors cursor-pointer" data-filter="Kiadva az ügyfélnek" type="button">
+        Kiadva az ügyfélnek
+      </button>
+<button class="filter-btn bg-surface-container-low hover:bg-surface-container text-on-surface-variant font-label-md text-label-md px-space-md py-space-xs rounded-lg transition-colors cursor-pointer" data-filter="Lezárva" type="button">
+        Lezárva
+      </button>
+</div>
+<div class="relative w-full lg:w-72">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-on-surface-variant text-[18px]">search</span>
+<input class="w-full bg-surface-container-low text-on-surface placeholder:text-on-surface-variant font-body-sm text-body-sm pl-9 pr-space-md py-space-sm rounded-lg focus:outline-none focus:bg-surface-container transition-colors" id="case-search" placeholder="Keresés cég vagy ügyszám alapján…" type="text">
+</div>
+</div>
+<!-- Main Cases Table -->
+<div class="bg-surface-container-lowest rounded-xl shadow-sm overflow-hidden">
+<div class="overflow-x-auto">
+<table class="w-full text-left border-collapse">
+<thead>
+<tr class="bg-surface-container-low">
+<th class="py-space-md px-space-lg font-label-md text-label-md text-on-surface-variant uppercase tracking-wider">Cég</th>
+<th class="py-space-md px-space-lg font-label-md text-label-md text-on-surface-variant uppercase tracking-wider">Ügyszám</th>
+<th class="py-space-md px-space-lg font-label-md text-label-md text-on-surface-variant uppercase tracking-wider">Állapot</th>
+<th class="py-space-md px-space-lg font-label-md text-label-md text-on-surface-variant uppercase tracking-wider">Oktatás</th>
+<th class="py-space-md px-space-lg font-label-md text-label-md text-on-surface-variant uppercase tracking-wider">Felülvizsgálat dátuma</th>
+<th class="py-space-md px-space-lg font-label-md text-label-md text-on-surface-variant uppercase tracking-wider text-right">Művelet</th>
+</tr>
+</thead>
+<tbody id="cases-tbody">
+<!-- Row 1: Alfa Pékség Kft. -->
+<tr class="case-row hover:bg-surface-container-low/60 transition-colors" data-search="alfa pékség kft. mi-2026/014" data-status="Kiadva az ügyfélnek">
+<td class="py-space-md px-space-lg">
+<div class="flex items-center gap-space-sm">
+<div class="w-9 h-9 rounded-lg bg-secondary-fixed text-on-secondary-fixed flex items-center justify-center font-label-lg text-label-lg shrink-0">
+                  AP
+                </div>
+<div class="min-w-0">
+<div class="font-title-md text-title-md text-on-surface truncate">Alfa Pékség Kft.</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant truncate">Élelmiszeripar • 100 fő</div>
+</div>
+</div>
+</td>
+<td class="py-space-md px-space-lg font-label-lg text-label-lg text-on-surface whitespace-nowrap">MI-2026/014</td>
+<td class="py-space-md px-space-lg whitespace-nowrap">
+<span class="inline-flex items-center gap-space-xs bg-secondary-fixed text-on-secondary-fixed font-label-sm text-label-sm px-space-sm py-space-xs rounded-lg">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>
+                Kiadva az ügyfélnek
+              </span>
+</td>
+<td class="py-space-md px-space-lg min-w-[200px]">
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-center justify-between font-body-sm text-body-sm">
+<span class="text-on-surface font-medium">37/100 visszaigazolva</span>
+<span class="text-on-surface-variant">37%</span>
+</div>
+<div class="w-full h-2 bg-surface-container rounded-full overflow-hidden">
+<div class="h-full bg-secondary rounded-full transition-all duration-500" style="width: 37%"></div>
+</div>
+</div>
+</td>
+<td class="py-space-md px-space-lg font-body-md text-body-md text-on-surface-variant whitespace-nowrap">2027. 11. 20.</td>
+<td class="py-space-md px-space-lg text-right whitespace-nowrap">
+<button class="inline-flex items-center gap-space-xs text-secondary hover:text-on-secondary-fixed-variant font-label-md text-label-md px-space-sm py-space-xs rounded-lg hover:bg-secondary-fixed/50 transition-colors cursor-pointer" type="button">
+<span>Megnyitás</span>
+<span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</button>
+</td>
+</tr>
+<!-- Row 2: Béta Autószerviz Bt. -->
+<tr class="case-row bg-surface-container-low/30 hover:bg-surface-container-low/60 transition-colors" data-search="béta autószerviz bt. mi-2026/015 egyedi tanácsadás" data-status="Minősítésre vár">
+<td class="py-space-md px-space-lg">
+<div class="flex items-center gap-space-sm">
+<div class="w-9 h-9 rounded-lg bg-error-container text-on-error-container flex items-center justify-center font-label-lg text-label-lg shrink-0">
+                  BA
+                </div>
+<div class="min-w-0">
+<div class="font-title-md text-title-md text-on-surface truncate">Béta Autószerviz Bt.</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant truncate">Gépjárműjavítás • 18 fő</div>
+</div>
+</div>
+</td>
+<td class="py-space-md px-space-lg font-label-lg text-label-lg text-on-surface whitespace-nowrap">MI-2026/015</td>
+<td class="py-space-md px-space-lg">
+<div class="flex flex-wrap items-center gap-space-xs">
+<span class="inline-flex items-center gap-space-xs bg-tertiary-fixed text-on-tertiary-fixed font-label-sm text-label-sm px-space-sm py-space-xs rounded-lg whitespace-nowrap">
+<span class="w-1.5 h-1.5 rounded-full bg-on-tertiary-fixed-variant"></span>
+                  Minősítésre vár
+                </span>
+<span class="inline-flex items-center gap-space-xs bg-error-container text-on-error-container font-label-sm text-label-sm px-space-sm py-space-xs rounded-lg whitespace-nowrap">
+<span class="material-symbols-outlined text-[14px]">error</span>
+                  Egyedi tanácsadás szükséges
+                </span>
+</div>
+</td>
+<td class="py-space-md px-space-lg min-w-[200px]">
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-center justify-between font-body-sm text-body-sm">
+<span class="text-on-surface-variant">Még nem indult</span>
+<span class="text-on-surface-variant">0%</span>
+</div>
+<div class="w-full h-2 bg-surface-container rounded-full overflow-hidden">
+<div class="h-full bg-outline-variant rounded-full" style="width: 0%"></div>
+</div>
+</div>
+</td>
+<td class="py-space-md px-space-lg font-body-md text-body-md text-on-surface-variant whitespace-nowrap">2027. 05. 15.</td>
+<td class="py-space-md px-space-lg text-right whitespace-nowrap">
+<button class="inline-flex items-center gap-space-xs text-secondary hover:text-on-secondary-fixed-variant font-label-md text-label-md px-space-sm py-space-xs rounded-lg hover:bg-secondary-fixed/50 transition-colors cursor-pointer" type="button">
+<span>Minősítés</span>
+<span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</button>
+</td>
+</tr>
+<!-- Row 3: Gamma Könyvelő Iroda Kft. -->
+<tr class="case-row hover:bg-surface-container-low/60 transition-colors" data-search="gamma könyvelő iroda kft. mi-2026/012" data-status="Jóváhagyásra vár">
+<td class="py-space-md px-space-lg">
+<div class="flex items-center gap-space-sm">
+<div class="w-9 h-9 rounded-lg bg-primary-fixed text-on-primary-fixed flex items-center justify-center font-label-lg text-label-lg shrink-0">
+                  GK
+                </div>
+<div class="min-w-0">
+<div class="font-title-md text-title-md text-on-surface truncate">Gamma Könyvelő Iroda Kft.</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant truncate">Pénzügyi szolgáltatás • 24 fő</div>
+</div>
+</div>
+</td>
+<td class="py-space-md px-space-lg font-label-lg text-label-lg text-on-surface whitespace-nowrap">MI-2026/012</td>
+<td class="py-space-md px-space-lg whitespace-nowrap">
+<span class="inline-flex items-center gap-space-xs bg-tertiary-fixed text-on-tertiary-fixed font-label-sm text-label-sm px-space-sm py-space-xs rounded-lg">
+<span class="w-1.5 h-1.5 rounded-full bg-on-tertiary-fixed"></span>
+                Jóváhagyásra vár
+              </span>
+</td>
+<td class="py-space-md px-space-lg min-w-[200px]">
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-center justify-between font-body-sm text-body-sm">
+<span class="text-on-surface-variant">Előkészítés alatt</span>
+<span class="text-on-surface-variant">0%</span>
+</div>
+<div class="w-full h-2 bg-surface-container rounded-full overflow-hidden">
+<div class="h-full bg-outline-variant rounded-full" style="width: 0%"></div>
+</div>
+</div>
+</td>
+<td class="py-space-md px-space-lg font-body-md text-body-md text-on-surface-variant whitespace-nowrap">2027. 08. 10.</td>
+<td class="py-space-md px-space-lg text-right whitespace-nowrap">
+<button class="inline-flex items-center gap-space-xs text-secondary hover:text-on-secondary-fixed-variant font-label-md text-label-md px-space-sm py-space-xs rounded-lg hover:bg-secondary-fixed/50 transition-colors cursor-pointer" type="button">
+<span>Jóváhagyás</span>
+<span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</button>
+</td>
+</tr>
+<!-- Row 4: Delta Logisztika Zrt. -->
+<tr class="case-row bg-surface-container-low/30 hover:bg-surface-container-low/60 transition-colors" data-search="delta logisztika zrt. mi-2026/008" data-status="Lezárva">
+<td class="py-space-md px-space-lg">
+<div class="flex items-center gap-space-sm">
+<div class="w-9 h-9 rounded-lg bg-surface-container-highest text-on-surface flex items-center justify-center font-label-lg text-label-lg shrink-0">
+                  DL
+                </div>
+<div class="min-w-0">
+<div class="font-title-md text-title-md text-on-surface truncate">Delta Logisztika Zrt.</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant truncate">Szállítmányozás • 48 fő</div>
+</div>
+</div>
+</td>
+<td class="py-space-md px-space-lg font-label-lg text-label-lg text-on-surface whitespace-nowrap">MI-2026/008</td>
+<td class="py-space-md px-space-lg whitespace-nowrap">
+<span class="inline-flex items-center gap-space-xs bg-primary-fixed text-on-primary-fixed font-label-sm text-label-sm px-space-sm py-space-xs rounded-lg">
+<span class="material-symbols-outlined text-[14px]">check_circle</span>
+                Lezárva
+              </span>
+</td>
+<td class="py-space-md px-space-lg min-w-[200px]">
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-center justify-between font-body-sm text-body-sm">
+<span class="text-on-surface font-medium">48/48 visszaigazolva</span>
+<span class="text-primary font-medium">100%</span>
+</div>
+<div class="w-full h-2 bg-surface-container rounded-full overflow-hidden">
+<div class="h-full bg-primary rounded-full transition-all duration-500" style="width: 100%"></div>
+</div>
+</div>
+</td>
+<td class="py-space-md px-space-lg font-body-md text-body-md text-on-surface-variant whitespace-nowrap">2027. 01. 12.</td>
+<td class="py-space-md px-space-lg text-right whitespace-nowrap">
+<button class="inline-flex items-center gap-space-xs text-on-surface-variant hover:text-on-surface font-label-md text-label-md px-space-sm py-space-xs rounded-lg hover:bg-surface-container transition-colors cursor-pointer" type="button">
+<span>Archívum</span>
+<span class="material-symbols-outlined text-[16px]">inventory_2</span>
+</button>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<!-- Empty state (hidden by default) -->
+<div class="hidden py-space-xl px-space-lg text-center" id="empty-state">
+<span class="material-symbols-outlined text-[40px] text-on-surface-variant mb-space-sm">search_off</span>
+<div class="font-title-md text-title-md text-on-surface">Nincs a szűrésnek megfelelő ügy</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant mt-space-xs">Próbáljon meg más keresőkifejezést vagy állapotjelzőt választani.</div>
+</div>
+</div>
+</div>
+<script>
+  (function() {
+    const filterButtons = document.querySelectorAll('.filter-btn');
+    const searchInput = document.getElementById('case-search');
+    const rows = document.querySelectorAll('.case-row');
+    const emptyState = document.getElementById('empty-state');
+
+    let currentFilter = 'all';
+    let currentSearch = '';
+
+    function applyFilters() {
+      let visibleCount = 0;
+      rows.forEach(row => {
+        const status = row.getAttribute('data-status');
+        const searchText = row.getAttribute('data-search') || '';
+        const matchesFilter = currentFilter === 'all' || status === currentFilter;
+        const matchesSearch = currentSearch === '' || searchText.toLowerCase().includes(currentSearch);
+
+        if (matchesFilter && matchesSearch) {
+          row.classList.remove('hidden');
+          visibleCount++;
+        } else {
+          row.classList.add('hidden');
+        }
+      });
+
+      if (visibleCount === 0) {
+        emptyState.classList.remove('hidden');
+      } else {
+        emptyState.classList.add('hidden');
+      }
+    }
+
+    filterButtons.forEach(btn => {
+      btn.addEventListener('click', () => {
+        currentFilter = btn.getAttribute('data-filter');
+        filterButtons.forEach(b => {
+          b.classList.remove('bg-primary', 'text-on-primary');
+          b.classList.add('bg-surface-container-low', 'text-on-surface-variant');
+        });
+        btn.classList.remove('bg-surface-container-low', 'text-on-surface-variant');
+        btn.classList.add('bg-primary', 'text-on-primary');
+        applyFilters();
+      });
+    });
+
+    searchInput.addEventListener('input', (e) => {
+      currentSearch = e.target.value.trim().toLowerCase();
+      applyFilters();
+    });
+  })();
+</script></main></div>
+
+</body></html>

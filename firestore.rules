@@ -1,0 +1,229 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /{document=**} {
+      allow read, write: if false;
+    }
+
+    function isValidId(id) {
+      return id is string && id.size() <= 128 && id.matches('^[a-zA-Z0-9_\\-]+$');
+    }
+
+    function incoming() {
+      return request.resource.data;
+    }
+
+    function existing() {
+      return resource.data;
+    }
+
+    function isSignedIn() {
+      return request.auth != null && request.auth.token.email_verified == true;
+    }
+
+    function isValidHelyzetek(h) {
+      return h is map
+        && h.keys().hasAll(['c1', 'c2', 'c3', 'c4', 'd'])
+        && h.keys().hasOnly(['c1', 'c2', 'c3', 'c4', 'd'])
+        && h.c1 is bool
+        && h.c2 is bool
+        && h.c3 is bool
+        && h.c4 is bool
+        && h.d is bool;
+    }
+
+    function isValidJavaslatok(listData) {
+      return listData is list
+        && listData.size() <= 6
+        && (
+          listData.size() == 0
+          || (
+            listData[0] is map
+            && listData[0].keys().hasAll(['csoport', 'ertek'])
+            && listData[0].keys().hasOnly(['csoport', 'ertek'])
+            && listData[0].csoport is string
+            && listData[0].csoport.size() >= 1
+            && listData[0].csoport.size() <= 16
+            && (listData[0].ertek is float || listData[0].ertek is int)
+          )
+        );
+    }
+
+    function isValidUgy(data) {
+      return data.keys().hasAll([
+          'ceg_nev',
+          'ugyszam',
+          'ugyfel_nev',
+          'ugyfel_email',
+          'ugyved_uid',
+          'allapot',
+          'leiras',
+          'javaslatok',
+          'helyzetek',
+          'korabbi_oktatas',
+          'felulvizsgalat_datuma',
+          'letrehozva',
+          'minositve',
+          'jovahagyva',
+          'ugyfel_megkapta',
+          'ugyfel_elolvasta',
+          'oktatasi_anyag',
+          'megosztva_munkavallaloknak'
+        ])
+        && data.keys().hasOnly([
+          'ceg_nev',
+          'ugyszam',
+          'ugyfel_nev',
+          'ugyfel_email',
+          'ugyved_uid',
+          'allapot',
+          'leiras',
+          'javaslatok',
+          'helyzetek',
+          'korabbi_oktatas',
+          'felulvizsgalat_datuma',
+          'letrehozva',
+          'minositve',
+          'jovahagyva',
+          'ugyfel_megkapta',
+          'ugyfel_elolvasta',
+          'oktatasi_anyag',
+          'megosztva_munkavallaloknak'
+        ])
+        && data.ceg_nev is string && data.ceg_nev.size() >= 1 && data.ceg_nev.size() <= 200
+        && data.ugyszam is string && data.ugyszam.size() >= 1 && data.ugyszam.size() <= 60
+        && data.ugyfel_nev is string && data.ugyfel_nev.size() >= 1 && data.ugyfel_nev.size() <= 150
+        && data.ugyfel_email is string && data.ugyfel_email.size() >= 3 && data.ugyfel_email.size() <= 254
+        && data.ugyved_uid is string && data.ugyved_uid == request.auth.uid
+        && data.allapot in ['minositesre_var', 'jovahagyasra_var', 'kiadva_az_ugyfelnek', 'lezarva']
+        && data.leiras is string && data.leiras.size() <= 10000
+        && isValidJavaslatok(data.javaslatok)
+        && isValidHelyzetek(data.helyzetek)
+        && data.korabbi_oktatas is bool
+        && data.felulvizsgalat_datuma is string && data.felulvizsgalat_datuma.size() <= 32
+        && data.letrehozva is timestamp
+        && (data.minositve == null || data.minositve is timestamp)
+        && (data.jovahagyva == null || data.jovahagyva is timestamp)
+        && (data.ugyfel_megkapta == null || data.ugyfel_megkapta is timestamp)
+        && (data.ugyfel_elolvasta == null || data.ugyfel_elolvasta is timestamp)
+        && (data.oktatasi_anyag == null || data.oktatasi_anyag in ['keri', 'nem_keri'])
+        && (data.megosztva_munkavallaloknak == null || data.megosztva_munkavallaloknak is timestamp);
+    }
+
+    function isValidMunkavallalo(data) {
+      return data.keys().hasAll(['email', 'elvegezte', 'elvegzes_datuma'])
+        && data.keys().hasOnly(['email', 'elvegezte', 'elvegzes_datuma'])
+        && data.email is string && data.email.size() >= 3 && data.email.size() <= 254
+        && data.elvegezte is bool
+        && (data.elvegzes_datuma == null || data.elvegzes_datuma is timestamp);
+    }
+
+    match /ugyek/{ugyId} {
+      allow get: if isSignedIn()
+        && isValidId(ugyId)
+        && existing().ugyved_uid == request.auth.uid;
+
+      allow list: if isSignedIn()
+        && existing().ugyved_uid == request.auth.uid;
+
+      allow create: if isSignedIn()
+        && isValidId(ugyId)
+        && isValidUgy(incoming())
+        && incoming().allapot == 'minositesre_var'
+        && incoming().letrehozva == request.time;
+
+      allow update: if isSignedIn()
+        && isValidId(ugyId)
+        && isValidUgy(incoming())
+        && existing().ugyved_uid == request.auth.uid
+        && existing().allapot != 'lezarva'
+        && incoming().ugyved_uid == existing().ugyved_uid
+        && incoming().letrehozva == existing().letrehozva
+        && (
+          // Action 1: Save AI description & embedding suggestions immediately
+          (
+            incoming().diff(existing()).affectedKeys().hasOnly(['leiras', 'javaslatok'])
+          )
+          ||
+          // Action 2: Save classification & move to jovahagyasra_var
+          (
+            incoming().allapot == 'jovahagyasra_var'
+            && incoming().minositve == request.time
+            && incoming().diff(existing()).affectedKeys().hasOnly([
+              'leiras',
+              'javaslatok',
+              'helyzetek',
+              'korabbi_oktatas',
+              'felulvizsgalat_datuma',
+              'minositve',
+              'allapot'
+            ])
+          )
+          ||
+          // Action 3: Approve and issue to client
+          (
+            incoming().allapot == 'kiadva_az_ugyfelnek'
+            && incoming().jovahagyva == request.time
+            && incoming().diff(existing()).affectedKeys().hasOnly(['allapot', 'jovahagyva'])
+          )
+          ||
+          // Action 4: Client preview feedback & sharing
+          (
+            existing().allapot == 'kiadva_az_ugyfelnek'
+            && incoming().diff(existing()).affectedKeys().hasOnly([
+              'ugyfel_megkapta',
+              'ugyfel_elolvasta',
+              'oktatasi_anyag',
+              'megosztva_munkavallaloknak'
+            ])
+          )
+          ||
+          // Action 5: Mark closed when all employees completed training
+          (
+            existing().allapot == 'kiadva_az_ugyfelnek'
+            && incoming().allapot == 'lezarva'
+            && incoming().diff(existing()).affectedKeys().hasOnly(['allapot'])
+          )
+        );
+
+      allow delete: if isSignedIn()
+        && isValidId(ugyId)
+        && existing().ugyved_uid == request.auth.uid;
+
+      match /munkavallalok/{munkavallaloId} {
+        allow get: if isSignedIn()
+          && isValidId(ugyId)
+          && isValidId(munkavallaloId)
+          && exists(/databases/$(database)/documents/ugyek/$(ugyId))
+          && get(/databases/$(database)/documents/ugyek/$(ugyId)).data.ugyved_uid == request.auth.uid;
+
+        allow list: if isSignedIn()
+          && isValidId(ugyId)
+          && exists(/databases/$(database)/documents/ugyek/$(ugyId))
+          && get(/databases/$(database)/documents/ugyek/$(ugyId)).data.ugyved_uid == request.auth.uid;
+
+        allow create: if isSignedIn()
+          && isValidId(ugyId)
+          && isValidId(munkavallaloId)
+          && isValidMunkavallalo(incoming())
+          && exists(/databases/$(database)/documents/ugyek/$(ugyId))
+          && get(/databases/$(database)/documents/ugyek/$(ugyId)).data.ugyved_uid == request.auth.uid;
+
+        allow update: if isSignedIn()
+          && isValidId(ugyId)
+          && isValidId(munkavallaloId)
+          && isValidMunkavallalo(incoming())
+          && exists(/databases/$(database)/documents/ugyek/$(ugyId))
+          && get(/databases/$(database)/documents/ugyek/$(ugyId)).data.ugyved_uid == request.auth.uid
+          && incoming().email == existing().email
+          && incoming().diff(existing()).affectedKeys().hasOnly(['elvegezte', 'elvegzes_datuma']);
+
+        allow delete: if isSignedIn()
+          && isValidId(ugyId)
+          && isValidId(munkavallaloId)
+          && exists(/databases/$(database)/documents/ugyek/$(ugyId))
+          && get(/databases/$(database)/documents/ugyek/$(ugyId)).data.ugyved_uid == request.auth.uid;
+      }
+    }
+  }
+}

@@ -1,0 +1,337 @@
+<!DOCTYPE html><html lang="hu"><head><meta charset="utf-8"><meta content="width=device-width, initial-scale=1.0" name="viewport"><meta content="web_dashboard" name="shell-type"><title>MI-megfelelési csomag (demó)</title><link href="https://fonts.googleapis.com" rel="preconnect"><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{"colors":{"on-primary-fixed":"#061d2f","on-tertiary":"#ffffff","inverse-on-surface":"#eff1f3","primary-fixed":"#cfe5fd","primary-container":"#0f2537","surface-variant":"#e0e3e5","secondary-container":"#4b69ea","on-secondary":"#ffffff","on-primary-container":"#788da3","on-tertiary-container":"#a68560","secondary-fixed-dim":"#b8c3ff","tertiary-container":"#341f04","on-surface-variant":"#43474c","error":"#ba1a1a","surface-container-low":"#f2f4f6","on-primary":"#ffffff","error-container":"#ffdad6","inverse-surface":"#2d3133","secondary":"#2d4fcf","tertiary":"#180b00","outline":"#74777d","surface-tint":"#4c6075","surface-bright":"#f7f9fb","on-secondary-fixed-variant":"#0736ba","on-background":"#191c1e","on-error":"#ffffff","on-error-container":"#93000a","surface-dim":"#d8dadc","inverse-primary":"#b3c9e0","on-secondary-fixed":"#001355","primary":"#000f1d","tertiary-fixed-dim":"#e6c098","surface":"#f7f9fb","secondary-fixed":"#dde1ff","on-primary-fixed-variant":"#34495c","surface-container-lowest":"#ffffff","primary-fixed-dim":"#b3c9e0","on-tertiary-fixed":"#2b1700","tertiary-fixed":"#ffddb9","surface-container-highest":"#e0e3e5","outline-variant":"#c3c7cd","surface-container-high":"#e6e8ea","surface-container":"#eceef0","on-secondary-container":"#fffbff","on-tertiary-fixed-variant":"#5c4223","background":"#f7f9fb","on-surface":"#191c1e"},"borderRadius":{"DEFAULT":"0.125rem","lg":"0.25rem","xl":"0.5rem","full":"0.75rem"},"spacing":{"space-xl":"2rem","space-xs":"0.25rem","margin":"2rem","space-md":"1rem","gutter":"1.5rem","space-sm":"0.5rem","space-lg":"1.5rem"},"fontFamily":{"title-lg":["Inter"],"title-md":["Inter"],"body-md":["Inter"],"headline-lg-mobile":["Inter"],"body-sm":["Inter"],"body-lg":["Inter"],"headline-lg":["Inter"],"headline-sm":["Inter"],"label-md":["Inter"],"label-lg":["Inter"],"headline-md":["Inter"],"label-sm":["Inter"]},"fontSize":{"title-lg":["18px",{"lineHeight":"26px","fontWeight":"600"}],"title-md":["16px",{"lineHeight":"24px","fontWeight":"600"}],"body-md":["14px",{"lineHeight":"20px","fontWeight":"400"}],"headline-lg-mobile":["24px",{"lineHeight":"32px","letterSpacing":"-0.015em","fontWeight":"600"}],"body-sm":["13px",{"lineHeight":"18px","fontWeight":"400"}],"body-lg":["16px",{"lineHeight":"24px","fontWeight":"400"}],"headline-lg":["32px",{"lineHeight":"40px","letterSpacing":"-0.02em","fontWeight":"600"}],"headline-sm":["20px",{"lineHeight":"28px","letterSpacing":"-0.01em","fontWeight":"600"}],"label-md":["12px",{"lineHeight":"16px","letterSpacing":"0.01em","fontWeight":"500"}],"label-lg":["14px",{"lineHeight":"20px","fontWeight":"500"}],"headline-md":["24px",{"lineHeight":"32px","letterSpacing":"-0.015em","fontWeight":"600"}],"label-sm":["11px",{"lineHeight":"16px","letterSpacing":"0.02em","fontWeight":"600"}]}}}};</script></head><body class="bg-surface font-body-md text-body-md text-on-surface"><aside class="fixed left-0 top-0 h-full w-64 bg-primary-container text-on-primary z-50 flex flex-col pt-space-lg pb-space-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="px-space-lg mb-space-xl"><div class="font-title-md text-title-md text-on-primary tracking-tight">…………… Ügyvédi Iroda</div><div class="font-label-md text-label-md text-on-primary-container mt-space-xs">MI-megfelelési csomag (demó)</div></div><nav class="flex-1 px-space-md flex flex-col gap-space-xs" data-active-classes="bg-secondary-container text-on-secondary-container font-semibold rounded-lg"><a aria-current="page" class="flex items-center px-space-md py-space-sm transition-colors bg-secondary-container text-on-secondary-container font-semibold rounded-lg" data-path="ügyek" href="#"><span class="material-symbols-outlined mr-space-sm text-[20px]">folder_open</span>Ügyek</a><a class="flex items-center px-space-md py-space-sm rounded-lg font-label-lg text-label-lg text-on-primary-container hover:bg-primary hover:text-on-primary transition-colors" data-path="új-ügy" href="#"><span class="material-symbols-outlined mr-space-sm text-[20px]">add_circle</span>Új ügy</a><div class="mt-space-lg mb-space-xs px-space-md font-label-sm text-label-sm uppercase tracking-wider text-on-primary-container">Előnézet</div><a class="flex items-center px-space-md py-space-sm rounded-lg font-label-lg text-label-lg text-on-primary-container hover:bg-primary hover:text-on-primary transition-colors" data-path="előnézet-ügyfél" href="#"><span class="material-symbols-outlined mr-space-sm text-[20px]">business_center</span>Ügyfél</a><a class="flex items-center px-space-md py-space-sm rounded-lg font-label-lg text-label-lg text-on-primary-container hover:bg-primary hover:text-on-primary transition-colors" data-path="előnézet-munkavállaló" href="#"><span class="material-symbols-outlined mr-space-sm text-[20px]">badge</span>Munkavállaló</a></nav></aside><div class="pl-64"><header class="fixed top-0 left-64 right-0 h-16 bg-surface/80 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)] z-40 flex items-center justify-end px-margin gap-space-md"><span class="font-label-lg text-label-lg text-on-surface">Ügyvéd (demó)</span><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></header><main class="relative pt-16 bg-surface min-h-screen w-full px-margin py-space-lg"><div class="flex flex-col w-full gap-space-xl">
+<!-- Felső összefoglaló és ügyazonosító sáv -->
+<section class="grid grid-cols-1 lg:grid-cols-12 gap-gutter items-stretch">
+<div class="bg-surface-container-lowest rounded-xl p-space-lg shadow-sm flex flex-col justify-between gap-space-md relative overflow-hidden lg:col-span-12">
+<div class="absolute -right-12 -top-12 w-48 h-48 rounded-full bg-primary-fixed/30 pointer-events-none"></div>
+<div class="flex flex-wrap items-center justify-between gap-space-sm relative z-10">
+<div class="flex items-center gap-space-sm">
+<span class="px-space-sm py-space-xs rounded-lg bg-primary-fixed text-on-primary-fixed font-label-sm text-label-sm uppercase tracking-wider">
+            Csomag és jóváhagyás
+          </span>
+<span class="font-label-md text-label-md text-on-surface-variant">
+            / Utolsó lépés a kiadás előtt
+          </span>
+</div>
+<span class="inline-flex items-center gap-1.5 px-space-sm py-space-xs rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">verified</span>
+          Jóváhagyásra kész
+        </span>
+</div>
+<div class="relative z-10">
+<h1 class="font-headline-md text-headline-md text-on-surface">Alfa Pékség Kft. – MI-2026/014</h1>
+<p class="font-body-md text-body-md text-on-surface-variant mt-space-xs max-w-2xl">
+          Az alábbi összeállított megfelelési csomag tartalmazza az ügyfél számára előkészített összes dokumentumot. Kattintson bármelyik tételre az előnézet megnyitásához vagy a letöltéshez.
+        </p>
+</div>
+<div class="flex flex-wrap items-center gap-space-lg pt-space-sm relative z-10">
+<div class="flex items-center gap-space-sm">
+<div class="w-9 h-9 rounded-lg bg-surface-container-low flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[20px]">business</span>
+</div>
+<div>
+<div class="font-label-sm text-label-sm text-on-surface-variant">Címzett</div>
+<div class="font-label-lg text-label-lg text-on-surface">Ügyfél (Alfa Pékség Kft.)</div>
+</div>
+</div>
+<div class="flex items-center gap-space-sm">
+<div class="w-9 h-9 rounded-lg bg-surface-container-low flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[20px]">folder_copy</span>
+</div>
+<div>
+<div class="font-label-sm text-label-sm text-on-surface-variant">Dokumentumok száma</div>
+<div class="font-label-lg text-label-lg text-on-surface">6 db összeállított anyag</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Készültségi mutató kártya -->
+
+</section>
+<!-- Összeállított megfelelési anyagok táblázata -->
+<section class="bg-surface-container-lowest rounded-xl shadow-sm overflow-hidden">
+<div class="px-space-lg py-space-md bg-surface-container-low flex flex-wrap items-center justify-between gap-space-sm">
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-primary text-[20px]">inventory_2</span>
+<h2 class="font-title-md text-title-md text-on-surface">
+          Összeállított megfelelési anyagok
+        </h2>
+</div>
+<span class="font-label-md text-label-md text-on-surface-variant">
+        Kattintson a sorokra a megnyitáshoz
+      </span>
+</div>
+<div class="overflow-x-auto">
+<table class="w-full text-left border-collapse">
+<thead>
+<tr class="bg-surface-container text-on-surface-variant">
+<th class="py-space-sm px-space-lg font-label-md text-label-md uppercase tracking-wider">Név</th>
+<th class="py-space-sm px-space-md font-label-md text-label-md uppercase tracking-wider">Jel</th>
+<th class="py-space-sm px-space-md font-label-md text-label-md uppercase tracking-wider">Formátum</th>
+<th class="py-space-sm px-space-md font-label-md text-label-md uppercase tracking-wider">Címzett</th>
+<th class="py-space-sm px-space-lg font-label-md text-label-md uppercase tracking-wider text-right">Művelet</th>
+</tr>
+</thead>
+<tbody class="bg-surface-container-lowest"><!-- 1. tétel -->
+<tr class="group cursor-pointer hover:bg-surface-container-low transition-colors" onclick="openDocPreview('Vezetői tájékoztató', 'A', 'Word')">
+  <td class="py-space-md px-space-lg">
+    <div class="flex items-center gap-space-sm">
+      <div class="w-9 h-9 rounded-lg bg-secondary-fixed text-on-secondary-fixed flex items-center justify-center shrink-0">
+        <span class="material-symbols-outlined text-[20px]">description</span>
+      </div>
+      <div class="min-w-0">
+        <div class="font-label-lg text-label-lg text-on-surface group-hover:text-secondary transition-colors font-semibold">
+          Vezetői tájékoztató
+        </div>
+      </div>
+    </div>
+  </td>
+  <td class="py-space-md px-space-md">
+    <span class="inline-flex items-center justify-center w-8 h-8 rounded-lg bg-surface-container font-label-lg text-label-lg text-on-surface font-semibold">
+      A
+    </span>
+  </td>
+  <td class="py-space-md px-space-md">
+    <span class="inline-flex items-center gap-1.5 px-space-sm py-space-xs rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-sm text-label-sm">
+      Word
+    </span>
+  </td>
+  <td class="py-space-md px-space-md">
+    <span class="inline-flex items-center gap-1 font-body-md text-body-md text-on-surface-variant">
+      <span class="material-symbols-outlined text-[16px]">person_outline</span>
+      Ügyfél
+    </span>
+  </td>
+  <td class="py-space-md px-space-lg text-right">
+    <a class="inline-flex items-center gap-1.5 px-space-sm py-space-xs rounded-lg text-secondary hover:bg-secondary-fixed/50 font-label-md text-label-md transition-colors" href="#megnyitas-a" onclick="event.preventDefault(); openDocPreview('Vezetői tájékoztató', 'A', 'Word')">
+      <span>Megnyitás</span>
+      <span class="material-symbols-outlined text-[18px]">open_in_new</span>
+    </a>
+  </td>
+</tr>
+<!-- 2. tétel -->
+<tr class="group cursor-pointer hover:bg-surface-container-low transition-colors" onclick="openDocPreview('Oktató diasor', 'B', 'PowerPoint')">
+  <td class="py-space-md px-space-lg">
+    <div class="flex items-center gap-space-sm">
+      <div class="w-9 h-9 rounded-lg bg-tertiary-fixed text-on-tertiary-fixed flex items-center justify-center shrink-0">
+        <span class="material-symbols-outlined text-[20px]">co_present</span>
+      </div>
+      <div class="min-w-0">
+        <div class="font-label-lg text-label-lg text-on-surface group-hover:text-secondary transition-colors font-semibold">
+          Oktató diasor
+        </div>
+      </div>
+    </div>
+  </td>
+  <td class="py-space-md px-space-md">
+    <span class="inline-flex items-center justify-center w-8 h-8 rounded-lg bg-surface-container font-label-lg text-label-lg text-on-surface font-semibold">
+      B
+    </span>
+  </td>
+  <td class="py-space-md px-space-md">
+    <span class="inline-flex items-center gap-1.5 px-space-sm py-space-xs rounded-full bg-tertiary-fixed text-on-tertiary-fixed font-label-sm text-label-sm">
+      PowerPoint
+    </span>
+  </td>
+  <td class="py-space-md px-space-md">
+    <span class="inline-flex items-center gap-1 font-body-md text-body-md text-on-surface-variant">
+      <span class="material-symbols-outlined text-[16px]">person_outline</span>
+      Ügyfél
+    </span>
+  </td>
+  <td class="py-space-md px-space-lg text-right">
+    <a class="inline-flex items-center gap-1.5 px-space-sm py-space-xs rounded-lg text-secondary hover:bg-secondary-fixed/50 font-label-md text-label-md transition-colors" href="#letoltes-b1" onclick="event.preventDefault(); openDocPreview('Oktató diasor', 'B', 'PowerPoint')">
+      <span>Letöltés</span>
+      <span class="material-symbols-outlined text-[18px]">download</span>
+    </a>
+  </td>
+</tr>
+<!-- 3. tétel -->
+<tr class="group cursor-pointer hover:bg-surface-container-low transition-colors" onclick="openDocPreview('Záró teszt, teljesítési igazolás, képzési nyilvántartás', 'B', 'Word')">
+  <td class="py-space-md px-space-lg">
+    <div class="flex items-center gap-space-sm">
+      <div class="w-9 h-9 rounded-lg bg-secondary-fixed text-on-secondary-fixed flex items-center justify-center shrink-0">
+        <span class="material-symbols-outlined text-[20px]">description</span>
+      </div>
+      <div class="min-w-0">
+        <div class="font-label-lg text-label-lg text-on-surface group-hover:text-secondary transition-colors font-semibold">
+          Záró teszt, teljesítési igazolás, képzési nyilvántartás
+        </div>
+      </div>
+    </div>
+  </td>
+  <td class="py-space-md px-space-md">
+    <span class="inline-flex items-center justify-center w-8 h-8 rounded-lg bg-surface-container font-label-lg text-label-lg text-on-surface font-semibold">
+      B
+    </span>
+  </td>
+  <td class="py-space-md px-space-md">
+    <span class="inline-flex items-center gap-1.5 px-space-sm py-space-xs rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-sm text-label-sm">
+      Word
+    </span>
+  </td>
+  <td class="py-space-md px-space-md">
+    <span class="inline-flex items-center gap-1 font-body-md text-body-md text-on-surface-variant">
+      <span class="material-symbols-outlined text-[16px]">person_outline</span>
+      Ügyfél
+    </span>
+  </td>
+  <td class="py-space-md px-space-lg text-right">
+    <a class="inline-flex items-center gap-1.5 px-space-sm py-space-xs rounded-lg text-secondary hover:bg-secondary-fixed/50 font-label-md text-label-md transition-colors" href="#letoltes-b-teszt" onclick="event.preventDefault(); openDocPreview('Záró teszt, teljesítési igazolás, képzési nyilvántartás', 'B', 'Word')">
+      <span>Letöltés</span>
+      <span class="material-symbols-outlined text-[18px]">download</span>
+    </a>
+  </td>
+</tr>
+<!-- 4. tétel -->
+<tr class="group cursor-pointer hover:bg-surface-container-low transition-colors" onclick="openDocPreview('Vidd magaddal kártyák', 'B', 'PDF')">
+  <td class="py-space-md px-space-lg">
+    <div class="flex items-center gap-space-sm">
+      <div class="w-9 h-9 rounded-lg bg-error-container text-on-error-container flex items-center justify-center shrink-0">
+        <span class="material-symbols-outlined text-[20px]">picture_as_pdf</span>
+      </div>
+      <div class="min-w-0">
+        <div class="font-label-lg text-label-lg text-on-surface group-hover:text-secondary transition-colors font-semibold">
+          Vidd magaddal kártyák
+        </div>
+      </div>
+    </div>
+  </td>
+  <td class="py-space-md px-space-md">
+    <span class="inline-flex items-center justify-center w-8 h-8 rounded-lg bg-surface-container font-label-lg text-label-lg text-on-surface font-semibold">
+      B
+    </span>
+  </td>
+  <td class="py-space-md px-space-md">
+    <span class="inline-flex items-center gap-1.5 px-space-sm py-space-xs rounded-full bg-error-container text-on-error-container font-label-sm text-label-sm">
+      PDF
+    </span>
+  </td>
+  <td class="py-space-md px-space-md">
+    <span class="inline-flex items-center gap-1 font-body-md text-body-md text-on-surface-variant">
+      <span class="material-symbols-outlined text-[16px]">person_outline</span>
+      Ügyfél
+    </span>
+  </td>
+  <td class="py-space-md px-space-lg text-right">
+    <a class="inline-flex items-center gap-1.5 px-space-sm py-space-xs rounded-lg text-secondary hover:bg-secondary-fixed/50 font-label-md text-label-md transition-colors" href="#megnyitas-b2" onclick="event.preventDefault(); openDocPreview('Vidd magaddal kártyák', 'B', 'PDF')">
+      <span>Megnyitás</span>
+      <span class="material-symbols-outlined text-[18px]">open_in_new</span>
+    </a>
+  </td>
+</tr>
+<!-- 5. tétel: Belső szabályzat (inaktív, hamarosan) -->
+<tr class="opacity-60 bg-surface-container-low/40">
+  <td class="py-space-md px-space-lg">
+    <div class="flex items-center gap-space-sm">
+      <div class="w-9 h-9 rounded-lg bg-surface-container text-on-surface-variant flex items-center justify-center shrink-0">
+        <span class="material-symbols-outlined text-[20px]">schedule</span>
+      </div>
+      <div class="min-w-0">
+        <div class="font-label-lg text-label-lg text-on-surface-variant font-semibold">
+          Belső szabályzat
+        </div>
+      </div>
+    </div>
+  </td>
+  <td class="py-space-md px-space-md">
+    <span class="inline-flex items-center justify-center w-8 h-8 rounded-lg bg-surface-container text-on-surface-variant font-label-lg text-label-lg">
+      B
+    </span>
+  </td>
+  <td class="py-space-md px-space-md">
+    <span class="inline-flex items-center px-space-sm py-space-xs rounded-full bg-surface-container text-on-surface-variant font-label-sm text-label-sm">
+      hamarosan
+    </span>
+  </td>
+  <td class="py-space-md px-space-md">
+    <span class="inline-flex items-center gap-1 font-body-md text-body-md text-on-surface-variant">
+      <span class="material-symbols-outlined text-[16px]">person_outline</span>
+      Ügyfél
+    </span>
+  </td>
+  <td class="py-space-md px-space-lg text-right">
+    <span class="text-on-surface-variant font-label-md text-label-md italic">—</span>
+  </td>
+</tr>
+<!-- 6. tétel -->
+<tr class="group cursor-pointer hover:bg-surface-container-low transition-colors" onclick="openDocPreview('Jelölési minták, 1. rész: Deepfake kép, videó vagy hang', 'C1', 'Word')">
+  <td class="py-space-md px-space-lg">
+    <div class="flex items-center gap-space-sm">
+      <div class="w-9 h-9 rounded-lg bg-secondary-fixed text-on-secondary-fixed flex items-center justify-center shrink-0">
+        <span class="material-symbols-outlined text-[20px]">description</span>
+      </div>
+      <div class="min-w-0">
+        <div class="font-label-lg text-label-lg text-on-surface group-hover:text-secondary transition-colors font-semibold">
+          Jelölési minták, 1. rész: Deepfake kép, videó vagy hang
+        </div>
+      </div>
+    </div>
+  </td>
+  <td class="py-space-md px-space-md">
+    <span class="inline-flex items-center justify-center w-8 h-8 rounded-lg bg-surface-container font-label-lg text-label-lg text-on-surface font-semibold">
+      C1
+    </span>
+  </td>
+  <td class="py-space-md px-space-md">
+    <span class="inline-flex items-center gap-1.5 px-space-sm py-space-xs rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-sm text-label-sm">
+      Word
+    </span>
+  </td>
+  <td class="py-space-md px-space-md">
+    <span class="inline-flex items-center gap-1 font-body-md text-body-md text-on-surface-variant">
+      <span class="material-symbols-outlined text-[16px]">person_outline</span>
+      Ügyfél
+    </span>
+  </td>
+  <td class="py-space-md px-space-lg text-right">
+    <a class="inline-flex items-center gap-1.5 px-space-sm py-space-xs rounded-lg text-secondary hover:bg-secondary-fixed/50 font-label-md text-label-md transition-colors" href="#letoltes-c1" onclick="event.preventDefault(); openDocPreview('Jelölési minták, 1. rész: Deepfake kép, videó vagy hang', 'C1', 'Word')">
+      <span>Letöltés</span>
+      <span class="material-symbols-outlined text-[18px]">download</span>
+    </a>
+  </td>
+</tr></tbody>
+</table>
+</div>
+</section>
+<!-- Alsó műveleti sáv -->
+<section class="flex flex-wrap items-center justify-between gap-space-md pt-space-sm">
+<button class="inline-flex items-center gap-space-sm px-space-md py-space-sm rounded-lg bg-surface-container-lowest text-on-surface shadow-sm hover:bg-surface-container-low font-label-lg text-label-lg transition-colors" onclick="showToast('Visszalépés a minősítéshez...')" type="button">
+<span class="material-symbols-outlined text-[18px]">arrow_back</span>
+      Vissza a minősítéshez
+    </button>
+<button class="inline-flex items-center gap-space-sm px-space-lg py-space-sm rounded-lg bg-primary text-on-primary shadow-sm hover:bg-primary-container font-label-lg text-label-lg transition-colors" onclick="approvePackage()" type="button">
+<span class="material-symbols-outlined text-[18px]">check_circle</span>
+      Jóváhagyom és kiadom az ügyfélnek
+    </button>
+</section>
+<!-- Visszajelző értesítés (Toast) -->
+<div class="fixed bottom-6 right-6 z-50 hidden items-center gap-space-sm px-space-md py-space-sm rounded-xl bg-primary-container text-on-primary shadow-md" id="action-toast">
+<span class="material-symbols-outlined text-[20px] text-secondary-fixed">info</span>
+<span class="font-label-lg text-label-lg" id="action-toast-text"></span>
+</div>
+</div>
+<script>
+  function showToast(message) {
+    const toast = document.getElementById('action-toast');
+    const text = document.getElementById('action-toast-text');
+    text.textContent = message;
+    toast.classList.remove('hidden');
+    toast.classList.add('flex');
+    clearTimeout(window._toastTimer);
+    window._toastTimer = setTimeout(() => {
+      toast.classList.add('hidden');
+      toast.classList.remove('flex');
+    }, 3200);
+  }
+
+  function openDocPreview(name, code, format) {
+    showToast(`Megnyitás (${code} • ${format}): ${name}`);
+  }
+
+  function approvePackage() {
+    showToast('Csomag jóváhagyva és kiadva az Alfa Pékség Kft. részére.');
+  }
+</script></main></div>
+
+</body></html>

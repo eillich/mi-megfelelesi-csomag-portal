@@ -1,0 +1,157 @@
+{
+  "entities": {
+    "Ugy": {
+      "title": "Ugy",
+      "description": "Ügyvédi irodai MI-rendeleti megfelelési ügy.",
+      "type": "object",
+      "properties": {
+        "ceg_nev": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 200,
+          "description": "Az ügyfél cégneve."
+        },
+        "ugyszam": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 60,
+          "description": "Az ügy nyilvántartási száma."
+        },
+        "ugyfel_nev": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 150,
+          "description": "Az ügyfél (cégvezető) neve."
+        },
+        "ugyfel_email": {
+          "type": "string",
+          "format": "email",
+          "minLength": 3,
+          "maxLength": 254,
+          "description": "Az ügyfél (cégvezető) e-mail-címe."
+        },
+        "ugyved_uid": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "description": "A felelős ügyvéd Firebase Auth UID azonosítója."
+        },
+        "allapot": {
+          "type": "string",
+          "enum": [
+            "minositesre_var",
+            "jovahagyasra_var",
+            "kiadva_az_ugyfelnek",
+            "lezarva"
+          ],
+          "description": "Az ügy aktuális állapota a munkafolyamatban."
+        },
+        "leiras": {
+          "type": "string",
+          "maxLength": 10000,
+          "description": "Az ügyfél MI-használatának szöveges leírása."
+        },
+        "javaslatok": {
+          "type": "array",
+          "description": "Szöveghasonlóság alapján számított csoportjavaslatok ({csoport, ertek})."
+        },
+        "helyzetek": {
+          "type": "object",
+          "description": "Az ügyvéd által bejelölt C1-C4 és D helyzetek."
+        },
+        "korabbi_oktatas": {
+          "type": "boolean",
+          "description": "Volt-e már korábban MI-oktatás az ügyfélnél."
+        },
+        "felulvizsgalat_datuma": {
+          "type": "string",
+          "maxLength": 32,
+          "description": "Következő felülvizsgálat dátuma ÉÉÉÉ.HH.NN. formátumban."
+        },
+        "letrehozva": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Létrehozás szerveroldali időbélyege."
+        },
+        "minositve": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Minősítés mentésének időbélyege vagy null."
+        },
+        "jovahagyva": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Csomag jóváhagyásának időbélyege vagy null."
+        },
+        "ugyfel_megkapta": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Ügyfél átvételi visszaigazolásának időbélyege vagy null."
+        },
+        "ugyfel_elolvasta": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Ügyfél elolvasási visszaigazolásának időbélyege vagy null."
+        },
+        "oktatasi_anyag": {
+          "type": "string",
+          "enum": ["keri", "nem_keri"],
+          "description": "Ügyfél oktatási anyag választása (null, keri, nem_keri)."
+        },
+        "megosztva_munkavallaloknak": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Munkavállalókkal való megosztás időbélyege vagy null."
+        }
+      },
+      "required": [
+        "ceg_nev",
+        "ugyszam",
+        "ugyfel_nev",
+        "ugyfel_email",
+        "ugyved_uid",
+        "allapot",
+        "leiras",
+        "javaslatok",
+        "helyzetek",
+        "korabbi_oktatas",
+        "felulvizsgalat_datuma",
+        "letrehozva"
+      ]
+    },
+    "Munkavallalo": {
+      "title": "Munkavallalo",
+      "description": "Az ügyhöz tartozó munkavállaló és oktatási teljesítési állapota.",
+      "type": "object",
+      "properties": {
+        "email": {
+          "type": "string",
+          "format": "email",
+          "minLength": 3,
+          "maxLength": 254,
+          "description": "A munkavállaló egyedi e-mail-címe."
+        },
+        "elvegezte": {
+          "type": "boolean",
+          "description": "Igazolta-e a munkavállaló az alapoktatás elvégzését."
+        },
+        "elvegzes_datuma": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Az elvégzés visszaigazolásának időbélyege vagy null."
+        }
+      },
+      "required": ["email", "elvegezte", "elvegzes_datuma"]
+    }
+  },
+  "firestore": {
+    "/ugyek/{ugyId}": {
+      "schema": { "$ref": "#/entities/Ugy" },
+      "description": "Az ügyvéd által kezelt MI-rendeleti megfelelési ügyek."
+    },
+    "/ugyek/{ugyId}/munkavallalok/{munkavallaloId}": {
+      "schema": { "$ref": "#/entities/Munkavallalo" },
+      "description": "Az adott ügyhöz tartozó munkavállalók és teljesítési státuszuk."
+    }
+  }
+}
